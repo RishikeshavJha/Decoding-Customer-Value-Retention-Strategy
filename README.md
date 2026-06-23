@@ -2,29 +2,58 @@
 
 > Summer Projects '26 | Consulting & Analytics Club, IIT Guwahati
 
-## 🎯 Project Overview
-
-Customer retention is one of the most critical drivers of long-term business success. While businesses often assume that repeat customers are loyal customers, a significant challenge remains:
-
-**Are customers genuinely loyal, or are they purchasing primarily because of discounts and promotional offers?**
-
-This project analyzes customer purchasing behavior using Python, SQL, and Power BI to identify high-value customers, measure promotion dependency, evaluate customer loyalty, and recommend data-driven retention strategies.
+A business analytics project focused on identifying **true customer loyalty**, measuring **promotion dependency**, segmenting customers based on value, and developing **data-driven retention strategies** using Python, SQL, and Power BI.
 
 ---
 
-## 🏢 Business Problem
+# 👥 Project Team
+
+### Rishikeshav Sanjay Jha
+
+* Data Analysis
+* SQL Analysis
+* Power BI Dashboard Development
+* Business Insights & Recommendations
+
+### Sejal Santosh Kumavat
+
+* Data Analysis
+* Business Research
+* Retention Strategy Development
+
+---
+
+# 🎯 Project Overview
+
+Customer retention is one of the most critical drivers of long-term business success. While businesses often assume that repeat customers are loyal customers, a significant challenge remains:
+
+### Are customers genuinely loyal, or are they purchasing primarily because of discounts and promotional offers?
+
+This project analyzes customer purchasing behavior to determine whether revenue is driven by:
+
+✅ Genuine Customer Loyalty
+
+OR
+
+⚠️ Promotion Dependency
+
+Using Python, SQL, and Power BI, we identified valuable customer segments, measured promotion dependency, compared multiple loyalty definitions, and developed actionable retention strategies.
+
+---
+
+# 🏢 Business Problem
 
 A direct-to-consumer fashion retailer wants to answer the following questions:
 
 * Who are the most valuable customers?
 * Which customers are truly loyal?
-* Which customers are dependent on discounts?
-* Is the business building genuine customer loyalty or discount dependency?
+* Which customers purchase primarily because of discounts?
+* Is the business building genuine loyalty or discount dependency?
 * What actions should be taken to improve retention and profitability?
 
 ---
 
-## 🎯 Project Objectives
+# 🎯 Project Objectives
 
 * Define customer loyalty using two different approaches.
 * Segment customers based on value and purchasing behavior.
@@ -35,7 +64,7 @@ A direct-to-consumer fashion retailer wants to answer the following questions:
 
 ---
 
-## 📂 Dataset Overview
+# 📂 Dataset Overview
 
 ### Dataset Size
 
@@ -61,9 +90,9 @@ A direct-to-consumer fashion retailer wants to answer the following questions:
 
 ---
 
-## 🔍 Loyalty Framework
+# 🔍 Loyalty Framework
 
-### Loyalty Score 1 – Value-Based Loyalty
+## Loyalty Score 1 – Value-Based Loyalty
 
 Measures customer value using:
 
@@ -71,7 +100,13 @@ Measures customer value using:
 * Subscription Status
 * Review Rating
 
-### Loyalty Score 2 – Behavior-Based Loyalty
+### Purpose
+
+Identifies customers who are engaged, satisfied, and actively purchasing.
+
+---
+
+## Loyalty Score 2 – Behavior-Based Loyalty
 
 Measures true customer commitment using:
 
@@ -79,13 +114,23 @@ Measures true customer commitment using:
 * Discount Usage
 * Promotion Dependency
 
-### Final Conclusion
+### Purpose
 
-After comparing both approaches, **Loyalty Score 2 proved to be a stronger indicator of genuine customer loyalty**, as it distinguishes loyal customers from discount-driven buyers.
+Identifies customers who continue purchasing even without promotional incentives.
 
 ---
 
-## 👥 Customer Segmentation
+## Final Conclusion
+
+After comparing both approaches:
+
+🏆 **Loyalty Score 2 proved to be the stronger indicator of genuine customer loyalty.**
+
+While Loyalty Score 1 measures customer engagement and satisfaction, Loyalty Score 2 better distinguishes truly loyal customers from discount-driven buyers.
+
+---
+
+# 👥 Customer Segmentation
 
 Customers were segmented into four value tiers:
 
@@ -101,26 +146,50 @@ This framework helped identify high-value customers and prioritize retention eff
 
 ---
 
-## 🛠️ Project Workflow
+# 🛠️ Project Workflow
 
-### Phase 1: Data Cleaning
+## Phase 1 – Data Cleaning
 
+Performed:
+
+* Missing value checks
+* Duplicate record analysis
 * Data validation
-* Duplicate checks
 * Data quality verification
-* Data type corrections
+* Column standardization
 
-### Phase 2: Feature Engineering
+---
+
+## Phase 2 – Feature Engineering
 
 Created:
 
-* Value Score
-* Customer Tier
-* Promotion Dependency Score
-* Loyalty Score 1
-* Loyalty Score 2
+### Value Score
 
-### Phase 3: Exploratory Data Analysis
+Measures overall customer value based on spending and purchasing behavior.
+
+### Customer Tier
+
+* Bronze
+* Silver
+* Gold
+* Platinum
+
+### Promotion Dependency Score
+
+Measures reliance on discounts and promotional campaigns.
+
+### Loyalty Score 1
+
+Value-Based Loyalty
+
+### Loyalty Score 2
+
+Behavior-Based Loyalty
+
+---
+
+## Phase 3 – Exploratory Data Analysis
 
 Performed analysis on:
 
@@ -131,31 +200,54 @@ Performed analysis on:
 * Geographic Performance
 * Customer Segments
 
-### Phase 4: SQL Business Analysis
+---
 
-Business-focused SQL queries were used for:
+## Phase 4 – SQL Business Analysis
 
-* Customer Tier Analysis
-* Revenue Analysis
-* Promotion Dependency Analysis
-* Loyalty Analysis
-* Geographic Opportunity Analysis
-* Category Performance Analysis
+Business-focused SQL analysis included:
 
-### Phase 5: Dashboard Development
+### Customer Tier Analysis
+
+* Revenue Contribution
+* Customer Distribution
+* Average Spend
+
+### Promotion Dependency Analysis
+
+* High Promo Dependency Customers
+* Low Promo Dependency Customers
+* Spending Behavior Comparison
+
+### Loyalty Analysis
+
+* Loyalty Score Comparison
+* Customer Loyalty Segmentation
+
+### Geographic Analysis
+
+* Top Revenue Generating States
+* Regional Growth Opportunities
+
+### Category Analysis
+
+* Revenue Contribution by Product Category
+
+---
+
+## Phase 5 – Dashboard Development
 
 Built an interactive Power BI dashboard to visualize key business insights.
 
 ---
 
-## 📊 Dashboard Preview
+# 📊 Dashboard Features
 
 ### Executive KPIs
 
-* Total Revenue: **233K**
-* Total Customers: **3.9K**
-* Average Value Score: **38.24**
-* Average Loyalty Score: **35.55**
+* Total Revenue: 233K
+* Total Customers: 3.9K
+* Average Value Score: 38.24
+* Average Loyalty Score: 35.55
 
 ### Dashboard Components
 
@@ -173,66 +265,89 @@ Built an interactive Power BI dashboard to visualize key business insights.
 
 ---
 
-## 📈 Key Findings
+# 📈 Key Findings
 
-### Customer Value Analysis
+## Customer Value Analysis
 
 💎 Platinum customers generated the highest revenue contribution.
 
-🥇 Gold customers emerged as the second most valuable segment.
+🥇 Gold customers emerged as the second most valuable customer segment.
 
-### Promotion Dependency
-
-⚠️ 43% of customers exhibited High Promotion Dependency.
-
-This indicates that a significant portion of revenue is influenced by promotional incentives rather than genuine loyalty.
-
-### Product Category Performance
-
-👕 Clothing emerged as the highest revenue-generating category.
-
-### Geographic Insights
-
-Several states generated significantly higher revenue, presenting opportunities for targeted marketing and expansion.
-
-### Loyalty Analysis
-
-Behavior-Based Loyalty (Loyalty Score 2) provided a more accurate representation of customer commitment because it accounted for promotion dependency.
+Revenue consistently increased from Bronze → Silver → Gold → Platinum.
 
 ---
 
-## 💡 Business Recommendations
+## Promotion Dependency Analysis
 
-### Promotional Sunset Plan
+⚠️ 43% of customers exhibited High Promotion Dependency.
 
-* Reduce blanket discount campaigns.
-* Shift focus toward value-driven retention.
+This indicates that a significant portion of revenue is influenced by promotional incentives rather than genuine customer loyalty.
 
-### Loyalty Program Enhancement
+---
 
-* Introduce tier-based reward systems.
+## Product Category Performance
+
+👕 Clothing emerged as the highest revenue-generating category.
+
+This category presents the strongest opportunity for growth and retention initiatives.
+
+---
+
+## Geographic Insights
+
+Several states generated significantly higher revenue than others, presenting opportunities for targeted marketing and regional expansion.
+
+---
+
+## Loyalty Analysis
+
+Behavior-Based Loyalty (Loyalty Score 2) provided a more accurate representation of customer commitment because it accounts for promotion dependency.
+
+Customers with high Loyalty Score 2 continue purchasing even without discounts, making them more valuable for long-term profitability.
+
+---
+
+# 💡 Strategic Recommendations
+
+## Promotional Sunset Plan
+
+* Gradually reduce blanket discount campaigns.
+* Shift from discount-driven sales to value-driven retention.
+
+---
+
+## Loyalty Program Enhancement
+
+* Introduce tier-based loyalty rewards.
 * Offer exclusive benefits to Platinum customers.
+* Increase engagement through personalized offers.
 
-### Customer Retention Strategy
+---
 
-Focus retention efforts on:
+## Customer Retention Strategy
+
+Prioritize:
 
 * Platinum Customers
 * Gold Customers
 * High Loyalty Score Customers
 * Low Promotion Dependency Customers
 
-### Category Growth Strategy
+---
 
-Increase investments in high-performing product categories such as Clothing.
+## Category Growth Strategy
 
-### Geographic Expansion
+Increase investments in high-performing categories such as Clothing.
+
+---
+
+## Geographic Expansion
 
 Expand marketing efforts in high-revenue and emerging regions.
 
 ---
 
-## 📸 Project Screenshots
+# 📸 Project Screenshots
 
 ### Customer Retention & Value Analytics Dashboard
 
@@ -252,32 +367,32 @@ Expand marketing efforts in high-revenue and emerging regions.
 
 ---
 
-## 🛠️ Technologies Used
+# 🛠️ Technologies Used
 
-### Programming & Analysis
+## Programming & Analysis
 
 * Python
 * Pandas
 * NumPy
 
-### Data Visualization
+## Data Visualization
 
 * Matplotlib
 * Seaborn
 * Power BI
 
-### Database
+## Database
 
 * SQL
 * MySQL Workbench
 
-### Business Intelligence
+## Business Intelligence
 
 * Power BI Dashboarding
 
 ---
 
-## 📁 Repository Structure
+# 📁 Repository Structure
 
 ```text
 Decoding-Customer-Value/
@@ -294,35 +409,41 @@ Decoding-Customer-Value/
 
 ---
 
-## 🚀 Future Enhancements
+# 🚀 Future Enhancements
 
 * Customer Churn Prediction
 * Customer Lifetime Value (CLV) Modeling
 * Recommendation Systems
-* Real-Time Business Dashboard
+* Real-Time Analytics Dashboard
 * Automated Retention Campaigns
 
 ---
 
-## 👨‍💻 Author
+# 🤝 Project Contributors
 
-**Rishikeshav Sanjay Jha**
-**Rishikeshav Sanjay Jha**
+This project was collaboratively completed by:
 
-Summer Projects '26
+* Rishikeshav Sanjay Jha
+* Sejal Santosh Kumavat
 
-Consulting & Analytics Club, IIT Guwahati
+as part of **Summer Projects '26** organized by the **Consulting & Analytics Club, IIT Guwahati**.
 
-### Connect With Me
+---
+
+# 👨‍💻 Connect With Us
+
+### Rishikeshav Sanjay Jha
 
 🔗 LinkedIn: linkedin.com/in/jharishikeshavsanjay/
 
 🔗 GitHub: github.com/RishikeshavJha
 
+### Sejal Santosh Kumavat
+
+🔗 LinkedIn: linkedin.com/in/sejal-kumavat-05a477382/
+
 ---
 
-## 🙏 Acknowledgements
+# 🙏 Acknowledgements
 
-Special thanks to the **Consulting & Analytics Club, IIT Guwahati** for organizing Summer Projects '26 and providing an opportunity to work on a real-world business analytics challenge.
-
-I would also like to thank **Sejal Santosh Kumavat** for her collaboration and contributions throughout the project.
+A sincere thanks to the **Consulting & Analytics Club, IIT Guwahati** for organizing Summer Projects '26 and providing an opportunity to work on a real-world business analytics challenge that combined data analysis, business intelligence, and strategic decision-making.
