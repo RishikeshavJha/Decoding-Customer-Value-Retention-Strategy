@@ -6,26 +6,19 @@ A business analytics project focused on identifying **true customer loyalty**, m
 
 ---
 
-# 👥 Project Team
+# 👨‍💻 Author
 
-### Rishikeshav Sanjay Jha
+**Rishikeshav Sanjay Jha**
 
-* Data Analysis
-* SQL Analysis
-* Power BI Dashboard Development
-* Business Insights & Recommendations
+Summer Projects '26
 
-### Sejal Santosh Kumavat
-
-* Data Analysis
-* Business Research
-* Retention Strategy Development
+Consulting & Analytics Club, IIT Guwahati
 
 ---
 
 # 🎯 Project Overview
 
-Customer retention is one of the most critical drivers of long-term business success. While businesses often assume that repeat customers are loyal customers, a significant challenge remains:
+Customer retention is one of the most important drivers of long-term business success. While businesses often assume that repeat customers are loyal customers, a significant challenge remains:
 
 ### Are customers genuinely loyal, or are they purchasing primarily because of discounts and promotional offers?
 
@@ -37,7 +30,7 @@ OR
 
 ⚠️ Promotion Dependency
 
-Using Python, SQL, and Power BI, we identified valuable customer segments, measured promotion dependency, compared multiple loyalty definitions, and developed actionable retention strategies.
+Using Python, SQL, and Power BI, this project identifies valuable customer segments, measures promotion dependency, compares multiple loyalty definitions, and develops actionable retention strategies.
 
 ---
 
@@ -279,7 +272,7 @@ Revenue consistently increased from Bronze → Silver → Gold → Platinum.
 
 ## Promotion Dependency Analysis
 
-⚠️ 43% of customers exhibited High Promotion Dependency.
+⚠️ Approximately **43% of customers exhibited High Promotion Dependency**.
 
 This indicates that a significant portion of revenue is influenced by promotional incentives rather than genuine customer loyalty.
 
@@ -392,20 +385,6 @@ Expand marketing efforts in high-revenue and emerging regions.
 
 ---
 
-# 📁 Repository Structure
-
-```text
-Decoding-Customer-Value/
-│
-├── data/
-├── notebook/
-├── sql/
-├── dashboard/
-├── report/
-├── presentation/
-├── screenshots/
-└── README.md
-```
 
 ---
 
@@ -414,33 +393,20 @@ Decoding-Customer-Value/
 * Customer Churn Prediction
 * Customer Lifetime Value (CLV) Modeling
 * Recommendation Systems
-* Real-Time Analytics Dashboard
+* Real-Time Business Dashboard
 * Automated Retention Campaigns
 
 ---
 
-# 🤝 Project Contributors
+# 🔗 Connect With Me
 
-This project was collaboratively completed by:
+**Rishikeshav Sanjay Jha**
 
-* Rishikeshav Sanjay Jha
-* Sejal Santosh Kumavat
+📧 Email: rishikeshavjha51@gmail.com
 
-as part of **Summer Projects '26** organized by the **Consulting & Analytics Club, IIT Guwahati**.
+💼 LinkedIn: linkedin.com/in/jharishikeshavsanjay/
 
----
-
-# 👨‍💻 Connect With Us
-
-### Rishikeshav Sanjay Jha
-
-🔗 LinkedIn: linkedin.com/in/jharishikeshavsanjay/
-
-🔗 GitHub: github.com/RishikeshavJha
-
-### Sejal Santosh Kumavat
-
-🔗 LinkedIn: linkedin.com/in/sejal-kumavat-05a477382/
+💻 GitHub: github.com/RishikeshavJha
 
 ---
 
